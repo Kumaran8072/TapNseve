@@ -1,0 +1,2204 @@
+/* -----------------------------------------
+[Master Stylesheet]
+
+Template Name: Suha - Multipurpose Ecommerce Mobile HTML Template
+Template Author: Designing World
+Template Author URL: https://themeforest.net/user/designing-world
+Version: 2.6.0
+Last Updated: December 18, 2021
+Created: December 15, 2019
+
+[Table of Contents]
+
+    * Google Fonts
+    * Include Third Party CSS Library
+        + Bootstrap CSS
+        + Animate CSS
+        + Owl Carousel CSS
+        + Font Awesome CSS
+        + Line Icon CSS
+    * Template Mixins
+        + Miscellaneous
+    * Template Variables
+    * Template Responsive
+    * Main Styles
+        + Reboot CSS
+        + Shortcode CSS
+        + Preloader CSS
+        + Animation CSS
+        + Demo CSS
+        + Header CSS
+        + Hero CSS
+        + Home CSS
+        + Footer CSS
+        + CTA CSS
+        + Register CSS
+        + Contact CSS
+        + Dark Mode CSS
+
+# [font-family]
+'Roboto', sans-serif;
+----------------------------------------- */
+/* Reboot CSS */
+* {
+  margin: 0;
+  padding: 0; }
+
+body,
+html {
+  font-family: "Roboto", sans-serif;
+  color: #747794;
+  overflow-x: hidden;
+  background-color: #e5e8ff;
+  scrollbar-width: thin;
+  padding-right: 0 !important; }
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #020310; }
+
+p {
+  color: #747794;
+  font-size: 14px; }
+
+a,
+a:hover,
+a:focus {
+  -webkit-transition-duration: 500ms;
+          transition-duration: 500ms;
+  text-decoration: none;
+  outline: 0 solid transparent;
+  -webkit-box-shadow: none;
+          box-shadow: none;
+  color: #100DD1; }
+
+ul {
+  margin: 0; }
+  ul li {
+    list-style: none;
+    text-decoration: none; }
+    ul li:hover, ul li:focus {
+      list-style: none;
+      text-decoration: none; }
+
+ol {
+  margin: 0; }
+
+img {
+  max-width: 100%;
+  height: auto; }
+
+/* Section Padding */
+.section-padding-30 {
+  padding-top: 30px;
+  padding-bottom: 30px; }
+
+.section-padding-0-30 {
+  padding-top: 0;
+  padding-bottom: 30px; }
+
+.section-padding-30-0 {
+  padding-top: 30px;
+  padding-bottom: 0; }
+
+.section-padding-30-14 {
+  padding-top: 30px;
+  padding-bottom: 14px; }
+
+/* Scrollup */
+#scrollUp {
+  bottom: 30px;
+  font-size: 16px;
+  right: 30px;
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  color: #ffffff;
+  text-align: center;
+  -webkit-box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.15);
+          box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.15);
+  -webkit-transition-duration: 500ms;
+          transition-duration: 500ms;
+  border-radius: 6px;
+  background-color: #020310; }
+  #scrollUp:hover, #scrollUp:focus {
+    background-color: #100DD1; }
+
+input:required,
+textarea:required {
+  -webkit-box-shadow: none !important;
+          box-shadow: none !important; }
+
+input:invalid,
+textarea:invalid {
+  -webkit-box-shadow: none !important;
+          box-shadow: none !important; }
+
+.no-boxshadow {
+  -webkit-box-shadow: none !important;
+          box-shadow: none !important; }
+
+@media only screen and (min-width: 1200px) {
+  .container {
+    max-width: 940px; } }
+
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+  .container {
+    max-width: 800px; } }
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+  .container {
+    max-width: 640px; } }
+
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+  .container {
+    max-width: 400px; } }
+
+@media only screen and (min-width: 576px) and (max-width: 767px) {
+  .container {
+    max-width: 450px; } }
+
+/* Preloader CSS */
+#preloader {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: 9999999;
+  top: 0;
+  left: 0;
+  background-color: #fef8ff;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  overflow: hidden; }
+
+/* Shortcodes CSS */
+.fz-14 {
+  font-size: 14px; }
+
+.h-100vh {
+  height: 100vh !important; }
+
+.bg-img {
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat; }
+
+.bg-fixed {
+  background-attachment: fixed; }
+
+.bg-overlay {
+  position: relative;
+  z-index: 1; }
+  .bg-overlay::after {
+    position: absolute;
+    content: "";
+    background: #100DD1;
+    background: -webkit-gradient(linear, right top, left top, from(#100DD1), to(#083afb));
+    background: linear-gradient(to left, #100DD1, #083afb);
+    opacity: 0.85;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    z-index: -1; }
+
+.bg-gray {
+  background-color: #fef8ff; }
+
+.btn,
+.btn:hover,
+.btn:focus {
+  font-weight: 700;
+  -webkit-box-shadow: none;
+          box-shadow: none; }
+
+.btn {
+  font-size: 14px; }
+
+.btn-group-lg > .btn,
+.btn-lg {
+  font-size: 1rem; }
+
+.btn-group-sm > .btn,
+.btn-sm {
+  font-size: 12px; }
+
+.btn-warning {
+  color: #fff;
+  background-color: #48308f;
+  border-color: #48308f; }
+  .btn-warning:hover, .btn-warning:focus {
+    color: #ffffff;
+    background-color: #020310;
+    border-color: #020310; }
+
+.btn-danger {
+  background-color: #ea4c62;
+  border-color: #ea4c62; }
+  .btn-danger:hover, .btn-danger:focus {
+    background-color: #020310;
+    border-color: #020310; }
+
+.btn-primary {
+  background-color: #100DD1;
+  border-color: #100DD1; }
+  .btn-primary:hover, .btn-primary:focus {
+    background-color: #020310;
+    border-color: #020310; }
+
+.btn-success {
+  background-color: #00b894;
+  border-color: #00b894; }
+  .btn-success:hover, .btn-success:focus {
+    background-color: #020310;
+    border-color: #020310; }
+
+.btn-info {
+  background-color: #21d6f1;
+  border-color: #21d6f1;
+  color: #ffffff; }
+  .btn-info:hover, .btn-info:focus {
+    background-color: #020310;
+    border-color: #020310;
+    color: #ffffff; }
+
+.bg-primary,
+.badge-primary {
+  background-color: #100DD1 !important; }
+
+.bg-danger,
+.badge-danger {
+  background-color: #ea4c62 !important; }
+
+.bg-warning,
+.badge-warning {
+  background-color: #ffaf00 !important;
+  color: #020310; }
+
+.bg-info,
+.badge-info {
+  background-color: #21d6f1 !important; }
+
+.bg-success,
+.badge-success {
+  background-color: #00b894 !important; }
+
+.text-dark {
+  color: #020310 !important; }
+
+.section-heading {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 1rem;
+  line-height: 1; }
+  .section-heading h6 {
+    margin-bottom: 0 !important;
+    color: #020310;
+    line-height: 1; }
+  .section-heading p {
+    margin-bottom: 0; }
+  .section-heading a {
+    color: #747794;
+    padding: 0 !important;
+    line-height: 1; }
+    .section-heading a:hover, .section-heading a:focus {
+      color: #020310; }
+
+.card {
+  border: 0 !important;
+  -webkit-box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+          box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  border-radius: 6px; }
+  .card .card-body {
+    padding: 1rem; }
+
+.card-img-top {
+  border-top-left-radius: calc(.75rem - 1px);
+  border-top-right-radius: calc(.75rem - 1px); }
+
+.border,
+.border-start,
+.border-right,
+.border-bottom,
+.border-top,
+.list-group-item {
+  border-color: #ebebeb !important; }
+
+.mfp-iframe-holder .mfp-content {
+  max-width: 1100px; }
+
+.internet-connection-status {
+  position: fixed;
+  background-color: transparent;
+  width: 100%;
+  height: 26px;
+  z-index: 99999;
+  text-align: center;
+  color: #ffffff;
+  bottom: 58px !important;
+  left: 0;
+  right: 0;
+  line-height: 26px;
+  font-weight: 700;
+  font-size: 12px; }
+
+/* Animation CSS */
+@-webkit-keyframes spin {
+  0% {
+    -webkit-transform: rotate(0);
+            transform: rotate(0); }
+  100% {
+    -webkit-transform: rotate(359deg);
+            transform: rotate(359deg); } }
+
+@keyframes spin {
+  0% {
+    -webkit-transform: rotate(0);
+            transform: rotate(0); }
+  100% {
+    -webkit-transform: rotate(359deg);
+            transform: rotate(359deg); } }
+
+@-webkit-keyframes burst {
+  0% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    opacity: 1; }
+  90% {
+    -webkit-transform: scale(1.5);
+            transform: scale(1.5);
+    opacity: 0; } }
+
+@keyframes burst {
+  0% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    opacity: 1; }
+  90% {
+    -webkit-transform: scale(1.5);
+            transform: scale(1.5);
+    opa                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           box-shadow: 0 8px 15px rgba(14, 14, 14, 0.175);
+      margin-bottom: 150px; }
+      @media only screen and (max-width: 767px) {
+        .preview-iframe-wrapper .preview-hero-area iframe {
+          display: none; } }
+  .preview-iframe-wrapper .tech-img ul li {
+    margin-right: 1rem; }
+    .preview-iframe-wrapper .tech-img ul li img {
+      max-height: 24px; }
+      @media only screen and (min-width: 768px) and (max-width: 991px) {
+        .preview-iframe-wrapper .tech-img ul li img {
+          max-height: 20px; } }
+      @media only screen and (max-width: 767px) {
+        .preview-iframe-wrapper .tech-img ul li img {
+          max-height: 20px; } }
+    .preview-iframe-wrapper .tech-img ul li:last-child {
+      margin-right: 0; }
+    .preview-iframe-wrapper .tech-img ul li:first-child img {
+      max-height: 20px; }
+  .preview-iframe-wrapper .features-area {
+    position: relative;
+    z-index: 1;
+    padding: 100px 0;
+    border-radius: 3rem 0 0 0; }
+    .preview-iframe-wrapper .features-area ul li {
+      position: relative;
+      z-index: 1;
+      padding-left: 1.5rem;
+      margin-top: 1rem; }
+      .preview-iframe-wrapper .features-area ul li::before {
+        position: absolute;
+        content: "\f00c";
+        top: 0;
+        left: 0;
+        font-family: "FontAwesome";
+        font-size: 16px;
+        color: #747794;
+        z-index: 1; }
+      .preview-iframe-wrapper .features-area ul li.active {
+        color: #020310;
+        font-weight: 500; }
+        .preview-iframe-wrapper .features-area ul li.active::before {
+          color: #020310; }
+
+.border-top.margin-100 {
+  margin-top: 100px; }
+
+.tablet-wrap {
+  position: relative;
+  z-index: 1;
+  margin-top: 95px; }
+
+.ipad-frame-wrap {
+  position: relative;
+  z-index: 1;
+  padding-left: 15px;
+  padding-right: 15px;
+  text-align: center; }
+  .ipad-frame-wrap iframe {
+    width: 768px;
+    height: 1024px;
+    border: 10px solid #d7def4;
+    border-radius: 1.5rem; }
+    @media only screen and (min-width: 768px) and (max-width: 991px) {
+      .ipad-frame-wrap iframe {
+        width: 100%; } }
+    @media only screen and (max-width: 767px) {
+      .ipad-frame-wrap iframe {
+        display: none; } }
+    @media only screen and (min-width: 576px) and (max-width: 767px) {
+      .ipad-frame-wrap iframe {
+        width: 100%;
+        height: 800px; } }
+
+.preview-footer-area {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100px; }
+  .preview-footer-area .footer-nav a {
+    margin-left: 1rem;
+    font-size: 14px;
+    color: #747794;
+    font-weight: 700; }
+    .preview-footer-area .footer-nav a:hover, .preview-footer-area .footer-nav a:focus {
+      color: #100DD1; }
+  .preview-footer-area .footer-logo img {
+    max-height: 50px; }
+
+.page-content-wrapper {
+  margin-top: 50px;
+  margin-bottom: 58px; }
+
+.pwa-install-alert {
+  position: fixed;
+  z-index: 999;
+  border-radius: 6px;
+  max-width: 18rem;
+  top: 62px;
+  right: 12px;
+  border: 0; }
+  .pwa-install-alert .toast-body {
+    padding: 1.25rem; }
+    .pwa-install-alert .toast-body .content img {
+      -webkit-box-flex: 0;
+          -ms-flex: 0 0 30px;
+              flex: 0 0 30px;
+      width: 30px;
+      max-width: 30px;
+      margin-right: 0.5rem; }
+    .pwa-install-alert .toast-body span {
+      font-size: 13px; }
+  .pwa-install-alert .close {
+    position: absolute;
+    top: 1rem;
+    right: 1.25rem;
+    z-index: 10; }
+    .pwa-install-alert .close span {
+      font-size: 18px;
+      color: #ffffff; }
+
+.page-nav {
+  position: relative;
+  z-index: 1; }
+  .page-nav li a {
+    color: #020310;
+    display: block;
+    padding: .75rem 1rem;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    margin-bottom: .5rem;
+    border-radius: 6px;
+    background-color: #ffffff;
+    font-size: 14px;
+    font-weight: 500; }
+    .page-nav li a i {
+      margin-left: auto; }
+    .page-nav li a:hover, .page-nav li a:focus {
+      color: #100DD1;
+      background-color: #fef8ff; }
+  .page-nav li:last-child a {
+    margin-bottom: 0; }
+  .page-nav li.nav-title {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    position: relative;
+    z-index: 1;
+    margin: 1rem 0;
+    font-size: 12px;
+    font-weight: 500;
+    padding-left: 4px;
+    line-height: 1; }
+    .page-nav li.nav-title span {
+      display: inline-block;
+      margin-left: .25rem;
+      width: 1rem;
+      height: 1rem;
+      text-align: center;
+      background-color: #020310;
+      color: #ffffff;
+      font-size: 10px;
+      border-radius: .25rem;
+      line-height: 1rem;
+      font-weight: 700; }
+
+.widget .widget-title {
+  display: block; }
+
+.widget .form-check-label {
+  font-size: 14px; }
+
+.select-product-catagory select {
+  padding: 0;
+  border: 0 !important;
+  padding-right: .875rem !important;
+  font-size: 14px;
+  background-color: transparent;
+  color: #747794;
+  background-position: right 0rem center; }
+  .select-product-catagory select:focus {
+    -webkit-box-shadow: none;
+            box-shadow: none; }
+
+.layout-options {
+  position: relative;
+  z-index: 1; }
+  .layout-options a {
+    display: inline-block;
+    width: 30px;
+    height: 24px;
+    background-color: #ffffff;
+    border-radius: 0.25rem;
+    margin-left: .5rem;
+    text-align: center;
+    font-size: 12px;
+    color: #747794; }
+    .layout-options a i {
+      line-height: 24px; }
+    .layout-options a.active, .layout-options a:hover, .layout-options a:focus {
+      color: #ffffff;
+      background-color: #ea4c62; }
+
+.notification-clear-all {
+  font-size: 12px; }
+
+.collection-card {
+  position: relative;
+  z-index: 1; }
+  .collection-card img {
+    border-radius: 6px; }
+  .collection-card .collection-title {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: 10;
+    color: #ffffff;
+    height: 40px;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 0 0 6px 6px;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 0.5rem;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between; }
+    .collection-card .collection-title span:last-child {
+      font-size: 10px;
+      padding-left: 1rem; }
+
+/* Header CSS */
+.header-area {
+  -webkit-transition-duration: 500ms;
+          transition-duration: 500ms;
+  background-color: #ffffff;
+  width: 100%;
+  height: 50px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  -webkit-box-shadow: 0 0 8px rgba(15, 15, 15, 0.15);
+          box-shadow: 0 0 8px rgba(15, 15, 15, 0.15); }
+
+.top-search-form {
+  position: relative;
+  z-index: 1; }
+  .top-search-form form {
+    position: relative;
+    z-index: 1; }
+    .top-search-form form .form-control {
+      max-width: 190px;
+      background-color: #ffffff;
+      height: 32px;
+      font-size: 12px;
+      padding: 10px 15px;
+      padding-left: 35px;
+      border: 1px solid #ebebeb;
+      color: #747794; }
+      @media only screen and (min-width: 480px) and (max-width: 767px) {
+        .top-search-form form .form-control {
+          max-width: 240px;
+          width: 240px; } }
+      @media only screen and (min-width: 768px) and (max-width: 991px) {
+        .top-search-form form .form-control {
+          max-width: 280px;
+          width: 280px; } }
+      @media only screen and (min-width: 992px) and (max-width: 1199px) {
+        .top-search-form form .form-control {
+          max-width: 280px;
+          width: 280px; } }
+      @media only screen and (min-width: 1200px) {
+        .top-search-form form .form-control {
+          max-width: 350px;
+          width: 350px; } }
+    .top-search-form form button {
+      background-color: transparent;
+      position: absolute;
+      top: 1px;
+      left: 10px;
+      width: 18px;
+      height: 30px;
+      border: 0;
+      z-index: 10;
+      color: #747794; }
+      .top-search-form fo                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                500ms;
+            transition-duration: 500ms;
+    -webkit-box-flex: 0;
+        -ms-flex: 0 0 50px;
+            flex: 0 0 50px;
+    max-width: 50px;
+    width: 50px;
+    padding: 12px;
+    border: 0;
+    text-align: center;
+    font-size: 1.25rem;
+    background-color: rgba(255, 255, 255, 0.25);
+    color: #ffffff;
+    font-weight: 700; }
+    .otp-verify-form .form-control::-webkit-input-placeholder {
+      color: #ffffff;
+      opacity: 0.5; }
+    .otp-verify-form .form-control::-moz-placeholder {
+      color: #ffffff;
+      opacity: 0.5; }
+    .otp-verify-form .form-control:-ms-input-placeholder {
+      color: #ffffff;
+      opacity: 0.5; }
+    .otp-verify-form .form-control::-ms-input-placeholder {
+      color: #ffffff;
+      opacity: 0.5; }
+    .otp-verify-form .form-control::placeholder {
+      color: #ffffff;
+      opacity: 0.5; }
+    .otp-verify-form .form-control:focus {
+      background-color: #ffaf00;
+      color: #020310; }
+
+.otp-sec {
+  font-weight: 500; }
+
+.suha-offcanvas-wrap {
+  width: 300px;
+  border-right: 0;
+  background: #100DD1;
+  background: -webkit-gradient(linear, right top, left top, from(#100DD1), to(#0d3bd1));
+  background: linear-gradient(to left, #100DD1, #0d3bd1); }
+  .suha-offcanvas-wrap .btn-close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    z-index: 100; }
+  .suha-offcanvas-wrap .offcanvas-body {
+    scrollbar-width: thin; }
+
+.sidenav-profile {
+  position: relative;
+  z-index: 1; }
+  .sidenav-profile .user-profile {
+    position: relative;
+    z-index: 1;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: 3rem auto 1.5rem; }
+    .sidenav-profile .user-profile::before {
+      position: absolute;
+      width: 110px;
+      height: 110px;
+      top: -15px;
+      left: -15px;
+      background-image: url(img/core-img/dot.png);
+      content: "";
+      z-index: -10;
+      opacity: 0.2;
+      border-radius: 50%; }
+    .sidenav-profile .user-profile img {
+      border-radius: 50%; }
+    .sidenav-profile .user-profile .user-designation {
+      position: absolute;
+      z-index: 1;
+      height: 46px;
+      width: 46px;
+      font-size: 12px;
+      border: 3px solid #ffffff;
+      background-color: #100DD1;
+      display: inline-block;
+      border-radius: 50%;
+      color: #ffffff;
+      line-height: 40px;
+      text-align: center;
+      font-weight: 700;
+      top: 0;
+      right: 0; }
+  .sidenav-profile .user-info {
+    position: relative;
+    z-index: 1;
+    text-align: center; }
+    .sidenav-profile .user-info h6,
+    .sidenav-profile .user-info p {
+      color: #ffffff; }
+    .sidenav-profile .user-info .available-balance {
+      margin-bottom: 0;
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: #ffffff; }
+
+.sidenav-nav {
+  margin: 3rem 0;
+  position: relative;
+  z-index: 1; }
+  .sidenav-nav li a {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    color: #ffffff;
+    padding-top: .625rem;
+    padding-bottom: .625rem;
+    padding-right: 1rem;
+    padding-left: 1rem;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: .375rem;
+    margin-bottom: .25rem; }
+    .sidenav-nav li a i {
+      -webkit-transition-duration: 500ms;
+              transition-duration: 500ms;
+      display: inline-block;
+      margin-right: 0.5rem;
+      font-size: 1rem;
+      color: #ffffff; }
+    .sidenav-nav li a:hover, .sidenav-nav li a:focus {
+      background-color: rgba(255, 255, 255, 0.15); }
+  .sidenav-nav li:last-child a {
+    margin-bottom: 0; }
+
+li.suha-dropdown-menu {
+  position: relative;
+  z-index: 1; }
+  li.suha-dropdown-menu ul {
+    display: none;
+    padding-left: 1rem; }
+    li.suha-dropdown-menu ul li a {
+      font-size: 13px;
+      padding-top: .5rem;
+      padding-bottom: .5rem; }
+  li.suha-dropdown-menu .dropdown-trigger-btn {
+    -webkit-transition-duration: 500ms;
+            transition-duration: 500ms;
+    height: 41px;
+    line-height: 41px;
+    color: #ffffff;
+    font-size: 12px;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 10;
+    text-align: right;
+    padding-right: 1rem;
+    border-radius: .375rem;
+    cursor: pointer; }
+    li.suha-dropdown-menu .dropdown-trigger-btn i {
+      -webkit-transition-duration: 500ms;
+              transition-duration: 500ms; }
+    li.suha-dropdown-menu .dropdown-trigger-btn:hover, li.suha-dropdown-menu .dropdown-trigger-btn:focus {
+      background-color: rgba(255, 255, 255, 0.15); }
+    li.suha-dropdown-menu .dropdown-trigger-btn.active {
+      background-color: rgba(255, 255, 255, 0.15); }
+      li.suha-dropdown-menu .dropdown-trigger-btn.active i {
+        -webkit-transform: rotate(-180deg);
+                transform: rotate(-180deg); }
+
+.suha-filter-offcanvas-wrap {
+  width: 240px;
+  border-right: 0;
+  background-color: #ffffff; }
+  .suha-filter-offcanvas-wrap .btn-close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    z-index: 100; }
+  .suha-filter-offcanvas-wrap .offcanvas-body {
+    scrollbar-width: thin; }
+
+/* Welcome Page CSS */
+.intro-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background: #100DD1;
+  background: -webkit-gradient(linear, right top, left top, from(#100DD1), to(#0d3bd1));
+  background: linear-gradient(to left, #100DD1, #0d3bd1);
+  z-index: 1; }
+  .intro-wrapper .background-shape {
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    opacity: 0.125;
+    z-index: -70;
+    top: -130px;
+    right: -85px; }
+
+.get-started-btn {
+  position: fixed;
+  z-index: 100;
+  bottom: 40px;
+  width: 280px;
+  left: 50%;
+  margin-left: -140px; }
+
+/* Hero Slide CSS */
+.hero-slides {
+  position: relative;
+  z-index: 1; }
+  .hero-slides .owl-prev,
+  .hero-slides .owl-next {
+    position: absolute;
+    top: 50%;
+    background-color: rgba(255, 255, 255, 0.11);
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    line-height: 30px;
+    left: 0;
+    margin-top: -15px;
+    color: #ffffff;
+    display: none; }
+  .hero-slides .owl-next {
+    left: auto;
+    right: 0; }
+  .hero-slides .owl-dots {
+    position: absolute;
+    width: 100%;
+    bottom: 15px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center; }
+    .hero-slides .owl-dots .owl-dot {
+      -webkit-transition-duration: 500ms;
+              transition-duration: 500ms;
+      position: relative;
+      z-index: 1;
+      margin: 0 5px;
+      width: 8px;
+      height: 8px;
+      -webkit-box-flex: 0;
+          -ms-flex: 0 0 8px;
+              flex: 0 0 8px;
+      max-width: 8px;
+      background-color: #ebebeb;
+      border-radius: 50%; }
+      .hero-slides .owl-dots .owl-dot.active {
+        background-color: #ffaf00; }
+        .hero-slides .owl-dots .owl-dot.active::after {
+          position: absolute;
+          width: calc(100% + 8px);
+          height: calc(100% + 8px);
+          z-index: 1;
+          content: "";
+          border: 2px solid #ffaf00;
+          left: -4px;
+          top: -4px;
+          border-radius: 50%; }
+
+.single-hero-slide {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 180px;
+  background-position: center center;
+  background-size: cover;
+  border-radius: 6px; }
+  @media only screen and (min-width: 480px) and (max-width: 767px) {
+    .single-hero-slide {
+      height: 200px; } }
+  @media only screen and (min-width: 576px) and (max-width: 767px) {
+    .single-hero-slide {
+      height: 220px; } }
+  @media only screen and (min-width: 768px) and (max-width: 991px) {
+    .single-hero-slide {
+      height: 280px; } }
+  @media only screen and (min-width: 992px) and (max-width: 1199px) {
+    .single-hero-slide {
+      height: 300px; } }
+  @media only screen and (min-width: 1200px) {
+    .single-hero-slide {
+      height: 420px; } }
+  .single-hero-slide .slide-content {
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 10; }
+    .single-hero-slide .slide-content .slide-text {
+      padding-left: 2rem;
+      padding-right: 1rem; }
+    @media only screen and (min-width: 768px) and (max-width: 991px) {
+      .single-hero-slide .slide-content h4 {
+        font-size: 2rem; } }
+    @media only screen and (min-width: 992px) and (max-width: 1199px) {
+      .single-hero-slide .slide-content h4 {
+        font-size: 2rem; } }
+    @media only screen and (min-width: 1200px) {
+      .single-hero-slide .slide-content h4 {
+        font-size: 2.5rem; } }
+    @media only screen and (min-width: 768px) and (max-width: 991px) {
+      .single-hero-slide .slide-content p {
+        font-size: 1.125rem; } }
+    @media only screen and (min-width: 992px) and (max-width: 1199px) {
+      .single-hero-slide .slide-content p {
+        font-size: 1.125rem; } }
+    @media only screen and (min-width: 1200px) {
+      .single-hero-slide .slide-content p {
+        font-size: 1.25rem; } }
+
+/* Live Chat CSS */
+.live-chat-intro {
+  position: relative;
+  z-index: 1;
+  background-color: #100DD1;
+  padding: 2rem 0;
+  text-align: center;
+  border-radius: 0 0 3rem 3rem; }
+  .live-chat-intro p {
+    color: #ffffff;
+    margin-bottom: 0.5rem; }
+  .live-chat-intro img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin: 0 auto .5rem;
+    display: block; }
+  .live-chat-intro .status {
+    position: relative;
+    z-index: 1;
+    color: #ffffff;
+    font-size: 14px;
+    display: inline-block; }
+    .live-chat-intro .status.online {
+      padding-left: 15px; }
+      .live-chat-intro .status.online::after {
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        background-color: #00b894;
+        border-radius: 50%;
+        content: "";
+        margin-top: -5px;
+        top: 50%;
+        left: 0;
+        z-index: 10;
+        -webkit-animation: flashing 1.5s infinite linear;
+                animation: flashing 1.5s infinite linear; }
+
+.agent-message-content {
+  position: relative;
+  z-index: 1;
+  margin-bottom: .5rem; }
+  .agent-message-content .agent-thumbnail {
+    -webkit-box-flex: 0;
+        -ms-flex: 0 0 30px;
+            flex: 0 0 30px;
+    max-width: 30px;
+    width: 30px; }
+    .agent-message-content .agent-thumbnail img {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      -webkit-box-shadow: 0 1px 3px 0 rgba(15, 15, 15, 0.175);
+              box-shadow: 0 1px 3px 0 rgba(15, 15, 15, 0.175);
+      background-color: #ffffff;
+      padding: 2px; }
+  .agent-message-content .agent-message-text {
+    position: relative;
+    z-index: 1; }
+    .agent-message-content .agent-message-text p {
+      display: inline-block;
+      background-color: #ffffff;
+      padding: .625rem 1rem;
+      border-radius: .75rem;
+      margin-bottom: .375rem; }
+    .agent-message-content .agent-message-text .writing-mode {
+      display: inline-block;
+      background-color: #ffffff;
+      padding: .625rem 1rem;
+      border-radius: .75rem;
+      margin-bottom: .375rem; }
+      .agent-message-content .agent-message-text .writing-mode .dot {
+        position: relative;
+        display: inline-block;
+        width: 0.375rem;
+        height: 0.375rem;
+        border-radius: 50%;
+        background-color: #ebebeb;
+        -webkit-animation: writingdot 1000ms linear 0s infinite;
+                animation: writingdot 1000ms linear 0s infinite; }
+        .agent-message-content .agent-message-text .writing-mode .dot:first-child {
+          margin-left: 0; }
+        .agent-message-content .agent-message-text .writing-mode .dot:nth-child(2) {
+          -webkit-animation-delay: 250ms;
+                  animation-delay: 250ms; }
+        .agent-message-content .agent-message-text .writing-mode .dot:nth-child(3) {
+          -webkit-animation-delay: 500ms;
+                  animation-delay: 500ms; }
+    .agent-message-content .agent-message-text span {
+      display: block;
+      font-size: 12px;
+      color: #747794;
+      margin-left: 0.5rem;
+      font-weight: 700;
+      line-height: 1; }
+
+@-webkit-keyframes writingdot {
+  0% {
+    top: 0; }
+  50% {
+    top: -6px; }
+  100% {
+    top: 0; } }
+
+@keyframes writingdot {
+  0% {
+    top: 0; }
+  50% {
+    top: -6px; }
+  100% {
+    top: 0; } }
+
+.user-message-content {
+  position: relative;
+  z-index: 1;
+  text-align: right;
+  margin-bottom: .5rem; }
+  .user-message-content .user-message-text {
+    padding-left: 3rem; }
+    .user-message-content .user-message-text p {
+      display: inline-block;
+      margin-bottom: .375rem;
+      background-color: #100DD1;
+      color: #ffffff;
+      padding: .625rem 1rem;
+      border-radius: .75rem; }
+    .user-message-content .user-message-text span {
+      font-size: 12px;
+      display: block;
+      color: #747794;
+      margin-right: 0.5rem;
+      font-weight: 700;
+      line-height: 1; }
+
+.type-text-form {
+  position: fixed;
+  width: 100%;
+  height: 55px;
+  bottom: 0;
+  left: 0;
+  background-color: #ffffff;
+  z-index: 99999; }
+  .type-text-form .file-upload {
+    position: absolute;
+    width: 26px;
+    height: 26px;
+    top: 50%;
+    left: .5rem;
+    z-index: 20;
+    border: 2px solid #ebebeb;
+    border-radius: 50%;
+    -webkit-transform: translateY(-50%);
+            transform: translateY(-50%);
+    cursor: pointer; }
+    .type-text-form .file-upload input {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 200;
+      opacity: 0;
+      cursor: pointer;
+      border-radius: 50%; }
+    .type-text-form .file-upload i {
+      position: absolute;
+      top: 0;
+      left: 0;
+      background-color: #ffffff;
+      height: 100%;
+      width: 100%;
+      z-index: 50;
+      text-align: center;
+      border-radius: 50%;
+      font-size: 12px;
+      line-height: 21px; }
+  .type-text-form .form-control {
+    -webkit-transition-duration: 500ms;
+            transition-duration: 500ms;
+    width: 100%;
+    height: 55px;
+    border-color: transparent;
+    color: #747794;
+    font-size: 13px;
+    padding-top: 17px;
+    padding-bottom: 17px;
+    padding-left: 2.5rem; }
+    .type-text-form .form-control:focus {
+      border-color: transparent; }
+  .type-text-form button[type="submit"] {
+    position: absolute;
+    width: 32px;
+    height: 32px;
+    top: 50%;
+    right: .5rem;
+    z-index: 30;
+    border: 0;
+    background-color: #ffffff;
+    color: #020310;
+    outline: none !important;
+    -webkit-transform: translateY(-50%);
+            transform: translateY(-50%);
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center; }
+
+/* Setting Card CSS */
+.settings-card {
+  margin-bottom: .5rem;
+  border-radius: .25rem; }
+  .settings-card .card-body {
+    padding: .75rem 1rem; }
+  .settings-card:last-child {
+    margin-bottom: 0; }
+
+.single-settings {
+  position: relative;
+  z-index: 1; }
+  .single-settings .title {
+    font-size: 14px; }
+    .single-settings .title i {
+      width: 22px;
+      height: 22px;
+      display: inline-block;
+      background-color: #8A4821;
+      text-align: center;
+      color: #ffffff;
+      line-height: 22px;
+      border-radius: .25rem;
+      margin-right: .5rem;
+      font-size: 14px; }
+    .single-settings .title span span {
+      font-size: 10px;
+      margin-left: 0.5rem; }
+  .single-settings .data-content {
+    font-size: 13px;
+    font-weight: 700; }
+    .single-settings .data-content a {
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+      -webkit-box-align: center;
+          -ms-flex-align: center;
+              align-items: center; }
+    .single-settings .data-content i {
+      margin-left: 0.25rem; }
+  .single-settings .toggle-button-cover {
+    position: relative;
+    z-index: 1; }
+  .single-settings .knobs,
+  .single-settings .layer {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0; }
+  .single-settings .button.r {
+    position: relative;
+    width: 45px;
+    height: 21px;
+    overflow: hidden;
+    border: 1px solid #ebebeb; }
+  .single-settings .button.r,
+  .single-settings .button.r .layer {
+    border-radius: 100px; }
+  .single-settings .checkbox {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+    z-index: 3; }
+  .single-settings .knobs {
+    z-index: 2; }
+  .single-settings .layer {
+    width: 100%;
+    background-color: transparent;
+    -webkit-transition: 0.3s ease all;
+    transition: 0.3s ease all;
+    z-index: 1; }
+  .single-settings .knobs:before {
+    content: '';
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 15px;
+    height: 15px;
+    background-color: #ea4c62;
+    border-radius: 50%;
+    -webkit-transition: 0.3s ease all, left 0.3s cubic-bezier(0.18, 0.89, 0.35, 1.15);
+    transition: 0.3s ease all, left 0.3s cubic-bezier(0.18, 0.89, 0.35, 1.15); }
+  .single-settings .checkbox:active + .knobs:before {
+    width: 45px;
+    border-radius: 100px; }
+  .single-settings .checkbox:checked:active + .knobs:before {
+    margin-left: -26px; }
+  .single-settings .checkbox:checked + .knobs:before {
+    content: '';
+    left: 24px;
+    background-color: #100DD1; }
+  .single-settings .checkbox:checked ~ .layer {
+    background-color: #fef8ff; }
+
+/* Catagory Card CSS */
+.catagory-card {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  -webkit-transition-duration: 500ms;
+          transition-duration: 500ms; }
+  .catagory-card a {
+    display: block; }
+  .catagory-card i {
+    margin-bottom: 0.75rem;
+    font-size: 1.75rem;
+    display: block;
+    color: #100DD1; }
+  .catagory-card span {
+    -webkit-transition-duration: 500ms;
+            transition-duration: 500ms;
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1;
+    color: #747794; }
+  .catagory-card:hover, .catagory-card:focus {
+    background-color: #fef8ff; }
+    .catagory-card:hover span, .catagory-card:focus span {
+      color: #100DD1; }
+
+.catagory-single-img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 160px;
+  background-position: center center;
+  background-size: cover;
+  border-radius: 6px; }
+  @media only screen and (min-width: 576px) and (max-width: 767px) {
+    .catagory-single-img {
+      height: 190px; } }
+  @media only screen and (min-width: 768px) and (max-width: 991px) {
+    .catagory-single-img {
+      height: 220px; } }
+  @media only screen and (min-width: 992px) and (max-width: 1199px) {
+    .catagory-single-img {
+      height: 250px; } }
+  @media only screen and (min-width: 1200px) {
+    .catagory-single-img {
+      height: 290px; } }
+
+/* Flash Sale CSS */
+.flash-sale-wrapper {
+  position: relative;
+  z-index: 1; }
+
+.flash-sale-slide.owl-carousel {
+  width: 130% !important; }
+  @media only screen and (min-width: 768px) and (max-width: 991px) {
+    .flash-sale-slide.owl-carousel {
+      width: 100% !important; } }
+  @media only screen and (min-width: 992px) and (max-width: 1199px) {
+    .flash-sale-slide.owl-carousel {
+      width: 100% !important; } }
+  @media only screen and (min-width: 1200px) {
+    .flash-sale-slide.owl-carousel {
+      width: 100% !important; } }
+
+.flash-sale-card {
+  position: relative;
+  z-index: 1;
+  -webkit-box-shadow: none !important;
+          box-shadow: none !important; }
+  .flash-sale-card img {
+    margin-bottom: 1rem; }
+  .flash-sale-card .product-title {
+    -webkit-transition-duration: 500ms;
+            transition-duration: 500ms;
+    color: #020310;
+    font-size: 14px;
+    font-weight: 500;
+    display: block;
+    line-height: 1.2;
+    margin-bottom: 0.25rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap; }
+  .flash-sale-card .sale-price {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #100DD1;
+    margin-bottom: 0; }
+  .flash-sale-card .real-price {
+    display: inline-block;
+    margin-left: 5px;
+    font-size: 12px;
+    text-decoration: line-through;
+    margin-bottom: 0.25rem;
+    color: #747794; }
+  .flash-sale-card .progress {
+    height: 0.25rem; }
+  .flash-sale-card .progress-title {
+    color: #747794;
+    font-size: 12px;
+    display: block; }
+  .flash-sale                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                z-index: 1; }
+  .sales-offer-content .sales-end {
+    -webkit-box-flex: 0;
+        -ms-flex: 0 0 60%;
+            flex: 0 0 60%;
+    max-width: 60%;
+    width: 60%; }
+  .sales-offer-content .sales-volume {
+    -webkit-box-flex: 0;
+        -ms-flex: 0 0 40%;
+            flex: 0 0 40%;
+    max-width: 40%;
+    width: 40%; }
+  .sales-offer-content .sales-volume .progress {
+    border-radius: 100px; }
+
+.sales-end-timer li {
+  line-height: 1;
+  margin-left: 0.5rem;
+  color: #ea4c62;
+  font-weight: 700;
+  font-size: 14px; }
+  .sales-end-timer li:first-child {
+    margin-left: 0; }
+
+.product-catagories {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 1rem; }
+  .product-catagories a {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    padding: .375rem .75rem;
+    background-color: #ffffff;
+    border-radius: 6px;
+    color: #020310;
+    font-size: 12px;
+    font-weight: 700; }
+    .product-catagories a img {
+      max-width: 1.5rem;
+      margin-right: 0.375rem; }
+    .product-catagories a:hover, .product-catagories a:focus {
+      color: #ea4c62; }
+
+.single-product-slide,
+.blog-details-post-thumbnail {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 380px;
+  background-position: center center;
+  background-size: cover; }
+  @media only screen and (min-width: 480px) and (max-width: 767px) {
+    .single-product-slide,
+    .blog-details-post-thumbnail {
+      height: 450px; } }
+  @media only screen and (min-width: 768px) and (max-width: 991px) {
+    .single-product-slide,
+    .blog-details-post-thumbnail {
+      height: 500px; } }
+  @media only screen and (min-width: 992px) and (max-width: 1199px) {
+    .single-product-slide,
+    .blog-details-post-thumbnail {
+      height: 520px; } }
+  @media only screen and (min-width: 1200px) {
+    .single-product-slide,
+    .blog-details-post-thumbnail {
+      height: 600px; } }
+
+.choose-color-wrapper .form-check-input {
+  width: 1.125rem;
+  height: 1.125rem; }
+
+.related-product-wrapper {
+  background-color: #ffffff; }
+
+.single-related-product-slide {
+  border-radius: 6px;
+  border: 1px solid #ebebeb; }
+
+/* Cart CSS */
+.cart-table {
+  position: relative;
+  z-index: 1; }
+  .cart-table table {
+    max-width: 100%; }
+    .cart-table table tbody tr {
+      background-color: #ffffff;
+      border-bottom: 2px dashed #ebebeb; }
+      .cart-table table tbody tr:last-child {
+        border-bottom: 0; }
+    .cart-table table a {
+      color: #020310;
+      font-weight: 700; }
+      .cart-table table a.remove-product {
+        color: #ffffff;
+        width: 24px;
+        height: 24px;
+        background-color: #ea4c62;
+        display: inline-block;
+        text-align: center;
+        line-height: 25px;
+        border-radius: 50%;
+        font-size: 10px; }
+        .cart-table table a.remove-product:hover, .cart-table table a.remove-product:focus {
+          color: #ffffff;
+          background-color: #020310; }
+      .cart-table table a span {
+        display: block;
+        color: #747794; }
+      .cart-table table a:hover, .cart-table table a:focus {
+        color: #100DD1; }
+  .cart-table .table td,
+  .cart-table .table th {
+    vertical-align: middle;
+    color: #747794;
+    font-size: 12px;
+    padding: 1rem .5rem;
+    border: 0; }
+  .cart-table img {
+    max-width: 2.5rem;
+    border: 1px solid #ebebeb; }
+  .cart-table .qty-text {
+    border: 2px solid #ebebeb;
+    width: 2.5rem;
+    text-align: center;
+    height: 2rem;
+    border-radius: .25rem;
+    -webkit-transition-duration: 300ms;
+            transition-duration: 300ms;
+    font-weight: 700; }
+    .cart-table .qty-text:focus {
+      border-color: #100DD1; }
+
+.coupon-card .card-body {
+  padding: 1.25rem; }
+
+.cart-amount-area .card-body {
+  padding: .75rem 1.25rem; }
+
+.apply-coupon {
+  position: relative;
+  z-index: 1; }
+  .apply-coupon p {
+    font-size: 12px; }
+
+.coupon-form {
+  position: relative;
+  z-index: 1; }
+  .coupon-form .form-control {
+    height: 34.4px;
+    padding: 5px 15px;
+    font-size: 12px;
+    border-radius: .4rem; }
+  .coupon-form button {
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 10;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0; }
+
+/* Order CSS */
+.my-order-wrapper {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: calc(100vh - 108px);
+  background-position: center center;
+  background-size: cover;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: end;
+      -ms-flex-align: end;
+          align-items: flex-end; }
+  .my-order-wrapper .card {
+    border-radius: 2rem 2rem 0 0; }
+    .my-order-wrapper .card::after {
+      width: 2px;
+      height: calc(100% - 3rem);
+      border-right: 2px dashed #ebebeb;
+      content: '';
+      position: absolute;
+      top: 1.5rem;
+      right: 35px; }
+
+.single-order-status {
+  position: relative;
+  z-index: 1;
+  line-height: 1;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-bottom: 1rem; }
+  .single-order-status:last-child {
+    margin-bottom: 0; }
+  .single-order-status .order-icon {
+    margin-right: 0.5rem;
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: #ffffff;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    border-radius: 50%;
+    color: #747794;
+    border: 1px solid #ebebeb; }
+  .single-order-status .order-text h6 {
+    font-size: 12px;
+    margin-bottom: 0.375rem;
+    line-height: 1;
+    color: #747794; }
+  .single-order-status .order-text span {
+    font-size: 12px;
+    display: block; }
+  .single-order-status .order-status {
+    margin-left: auto !important; }
+    .single-order-status .order-status svg {
+      color: #747794; }
+  .single-order-status.active .order-icon {
+    color: #020310; }
+  .single-order-status.active .order-text h6 {
+    font-size: 13px;
+    color: #020310; }
+  .single-order-status.active .order-status svg {
+    color: #00b894; }
+
+.order-success-wrapper {
+  position: relative;
+  width: 100%;
+  background: #100DD1;
+  background: -webkit-gradient(linear, right top, left top, from(#100DD1), to(#0d3bd1));
+  background: linear-gradient(to left, #100DD1, #0d3bd1);
+  height: 100vh;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  text-align: center;
+  padding: 1rem 3rem; }
+  .order-success-wrapper i {
+    display: inline-block;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #ffffff; }
+  .order-success-wrapper h5 {
+    color: #ffffff; }
+  .order-success-wrapper p {
+    margin-bottom: 0;
+    font-size: 13px;
+    color: #ffffff; }
+
+.billing-information-card {
+  position: relative;
+  z-index: 1; }
+
+.billing-information-title-card {
+  border-radius: .5rem .5rem 0 0;
+  border-color: #ea4c62; }
+
+.shipping-method-choose-title-card {
+  border-radius: .5rem .5rem 0 0;
+  border-color: #00b894; }
+
+.shipping-method-choose-card {
+  border-radius: 0 0 .5rem .5rem; }
+
+.single-payment-method a {
+  display: block;
+  position: relative;
+  z-index: 1;
+  background-color: #ffffff;
+  text-align: center;
+  padding: 2rem 1rem;
+  border-radius: 6px; }
+  .single-payment-method a::after {
+    -webkit-transition-duration: 500ms;
+            transition-duration: 500ms;
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    z-index: 10;
+    content: '\f00c';
+    font-family: 'FontAwesome';
+    border-radius: 50%;
+    width: 1.75rem;
+    height: 1.75rem;
+    background-color: #00b894;
+    color: #ffffff;
+    line-height: 1.75rem;
+    opacity: 0; }
+  .single-payment-method a i {
+    font-size: 3rem;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      z-index: 1; }
+  .contact-form .form-group {
+    position: relative;
+    z-index: 1; }
+  .contact-form form > .form-group > label {
+    position: absolute;
+    text-align: center;
+    z-index: 100;
+    border-radius: 50%;
+    left: 10px;
+    font-size: 16px;
+    margin-bottom: 0;
+    color: #747794;
+    top: 11px; }
+  .contact-form .form-control {
+    border-radius: 6px;
+    border: 0;
+    color: #747794;
+    font-size: 13px;
+    background-color: #ffffff;
+    height: 46px;
+    padding: 0.75rem 1.25rem; }
+    .contact-form .form-control::-webkit-input-placeholder {
+      color: #747794;
+      opacity: 1; }
+    .contact-form .form-control::-moz-placeholder {
+      color: #747794;
+      opacity: 1; }
+    .contact-form .form-control:-ms-input-placeholder {
+      color: #747794;
+      opacity: 1; }
+    .contact-form .form-control::-ms-input-placeholder {
+      color: #747794;
+      opacity: 1; }
+    .contact-form .form-control::placeholder {
+      color: #747794;
+      opacity: 1; }
+  .contact-form textarea.form-control {
+    height: 120px; }
+
+.google-maps-wrap {
+  position: relative;
+  z-index: 1; }
+  .google-maps-wrap iframe {
+    width: 100%;
+    height: 300px;
+    border: 0; }
+
+/* Cta Area */
+.cta-area {
+  position: relative;
+  z-index: 2; }
+  .cta-area .cta-text {
+    position: relative;
+    z-index: 1;
+    border-radius: 6px;
+    background-size: cover;
+    background-position: center center; }
+    .cta-area .cta-text::after {
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      position: absolute;
+      content: "";
+      background: #100DD1;
+      background: -webkit-gradient(linear, right top, left top, from(#100DD1), to(#0d3bd1));
+      background: linear-gradient(to left, #100DD1, #0d3bd1);
+      z-index: -10;
+      border-radius: 6px;
+      opacity: .8; }
+
+.video-cta-content {
+  position: relative;
+  z-index: 1;
+  height: 170px; }
+  .video-cta-content a {
+    padding: 0 !important;
+    width: 3rem;
+    height: 3rem; }
+    .video-cta-content a i {
+      font-size: 1.125rem;
+      line-height: 46px;
+      padding-left: 0.25rem; }
+
+.discount-coupon-card {
+  position: relative;
+  z-index: 1;
+  background-color: #00b894 !important; }
+  .discount-coupon-card .coupon-text-wrap h3,
+  .discount-coupon-card .coupon-text-wrap h4,
+  .discount-coupon-card .coupon-text-wrap h5,
+  .discount-coupon-card .coupon-text-wrap h6 {
+    border-right: 1px solid rgba(255, 255, 255, 0.75); }
+
+/* Profile Data CSS */
+.single-profile-data {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 1.25rem; }
+  .single-profile-data:last-child {
+    margin-bottom: 0; }
+  .single-profile-data .title {
+    -webkit-box-flex: 0;
+        -ms-flex: 0 0 50%;
+            flex: 0 0 50%;
+    width: 50%;
+    max-width: 50%;
+    font-size: 12px;
+    color: #020310; }
+    .single-profile-data .title i {
+      width: 22px;
+      height: 22px;
+      display: inline-block;
+      background-color: #8A4821;
+      text-align: center;
+      color: #ffffff;
+      line-height: 23px;
+      border-radius: .25rem;
+      margin-right: .4rem;
+      font-size: 12px; }
+    .single-profile-data .title span {
+      line-height: 1; }
+  .single-profile-data .data-content {
+    -webkit-box-flex: 0;
+        -ms-flex: 0 0 50%;
+            flex: 0 0 50%;
+    width: 50%;
+    max-width: 50%;
+    font-size: 13px;
+    text-align: right;
+    color: #747794; }
+
+.user-data-card {
+  position: relative;
+  z-index: 1;
+  border-color: #ffffff;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0; }
+  .user-data-card .card-body {
+    padding: 1.25rem; }
+  .user-data-card .title {
+    font-size: 13px;
+    color: #020310;
+    font-weight: 500;
+    margin-bottom: 0; }
+    .user-data-card .title i {
+      width: 24px;
+      height: 24px;
+      display: inline-block;
+      background-color: #00b894;
+      text-align: center;
+      color: #ffffff;
+      line-height: 24px;
+      border-radius: .25rem;
+      margin-right: .4rem;
+      font-size: 14px; }
+  .user-data-card .form-control {
+    height: 36px;
+    padding: 0 15px;
+    color: #747794;
+    font-size: 13px; }
+  .user-da                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    z-index: 100; }
+    .single-vendor-wrap .vendor-profile img {
+      max-width: 2.5rem; }
+
+.vendor-details-wrap {
+  position: relative;
+  z-index: 1; }
+  .vendor-details-wrap.bg-overlay::after {
+    background: #020310;
+    opacity: .5; }
+  .vendor-details-wrap .vendor-profile {
+    padding: 0.5rem;
+    width: 4rem;
+    height: 4rem;
+    background-color: #ffffff;
+    border-radius: .25rem;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    z-index: 100; }
+    .vendor-details-wrap .vendor-profile img {
+      max-width: 2.5rem; }
+  .vendor-details-wrap .vendor-info p {
+    font-size: 12px; }
+  .vendor-details-wrap .vendor-info .ratings i {
+    color: #ffaf00;
+    margin-right: 4px;
+    font-size: 12px; }
+  .vendor-details-wrap .vendor-info span {
+    font-size: 12px; }
+  .vendor-details-wrap .single-basic-info {
+    color: #ffffff;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    margin-right: 1rem; }
+    .vendor-details-wrap .single-basic-info:last-child {
+      margin-right: 0; }
+    .vendor-details-wrap .single-basic-info .icon {
+      line-height: 1;
+      margin-right: .25rem; }
+    .vendor-details-wrap .single-basic-info span {
+      font-size: 12px; }
+
+.vendor-tabs {
+  background-color: #ffffff; }
+  .vendor-tabs .nav-tabs {
+    border-bottom: 0; }
+  .vendor-tabs .nav-link {
+    margin-bottom: 0;
+    border: 0;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    color: #747794;
+    font-size: 12px;
+    font-weight: 700; }
+  .vendor-tabs .nav-item.show .nav-link,
+  .vendor-tabs .nav-link.active {
+    color: #020310; }
+
+/* Night Mode */
+#previewPage[data-theme="dark"] {
+  background-color: #e7eaf5; }
+  #previewPage[data-theme="dark"] body {
+    background-color: #e7eaf5; }
+  #previewPage[data-theme="dark"] .preview-iframe-wrapper .preview-hero-area .preview-content-wrapper .demo-title {
+    color: #020310; }
+  #previewPage[data-theme="dark"] h1,
+  #previewPage[data-theme="dark"] h2,
+  #previewPage[data-theme="dark"] h3,
+  #previewPage[data-theme="dark"] h4,
+  #previewPage[data-theme="dark"] h5,
+  #previewPage[data-theme="dark"] h6 {
+    color: #020310; }
+
+[data-theme="dark"] {
+  background-color: #0C153B; }
+  [data-theme="dark"] #preloader {
+    background-color: #0C153B; }
+  [data-theme="dark"] body {
+    background-color: #0C153B; }
+  [data-theme="dark"] a,
+  [data-theme="dark"] a:hover,
+  [data-theme="dark"] a:focus {
+    color: #ffffff; }
+  [data-theme="dark"] h1,
+  [data-theme="dark"] h2,
+  [data-theme="dark"] h3,
+  [data-theme="dark"] h4,
+  [data-theme="dark"] h5,
+  [data-theme="dark"] h6 {
+    color: rgba(255, 255, 255, 0.9); }
+  [data-theme="dark"] .header-area {
+    background-color: #0C153B;
+    -webkit-box-shadow: 0 3px 12px rgba(255, 255, 255, 0.175);
+            box-shadow: 0 3px 12px rgba(255, 255, 255, 0.175); }
+  [data-theme="dark"] .footer-nav-area {
+    background-color: #0C153B;
+    -webkit-box-shadow: 0 -3px 12px rgba(255, 255, 255, 0.175);
+            box-shadow: 0 -3px 12px rgba(255, 255, 255, 0.175); }
+  [data-theme="dark"] .card {
+    border-color: #242644;
+    background-color: #242644;
+    -webkit-box-shadow: none;
+            box-shadow: none; }
+  [data-theme="dark"] .suha-footer-nav ul li a {
+    color: rgba(255, 255, 255, 0.8); }
+  [data-theme="dark"] .suha-footer-nav ul li.active a {
+    color: #ffaf00; }
+  [data-theme="dark"] .suha-footer-nav ul li a:hover,
+  [data-theme="dark"] .suha-footer-nav ul li a:focus {
+    color: #ffaf00; }
+  [data-theme="dark"] .top-search-form form .form-control {
+    background-color: transparent;
+    border-color: rgba(255, 255, 255, 0.125); }
+  [data-theme="dark"] .btn-warning:hover, [data-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ayment-method a:hover h6, [data-theme="dark"] .single-payment-method a:focus h6 {
+      color: #100DD1; }
+  [data-theme="dark"] .billing-information-title-card {
+    border-color: transparent; }
+  [data-theme="dark"] .shipping-method-choose-title-card {
+    border-color: transparent; }
+  [data-theme="dark"] .language-area-wrapper input[type="radio"]:checked ~ label,
+  [data-theme="dark"] .shipping-method-choose input[type="radio"]:checked ~ label {
+    color: #ffffff;
+    background-color: rgba(16, 13, 209, 0.7); }
+  [data-theme="dark"] .language-area-wrapper input[type="radio"]:checked ~ .check::before,
+  [data-theme="dark"] .shipping-method-choose input[type="radio"]:checked ~ .check::before {
+    background: #ffffff; }
+  [data-theme="dark"] .language-area-wrapper input[type="radio"]:checked ~ .check,
+  [data-theme="dark"] .shipping-method-choose input[type="radio"]:checked ~ .check {
+    border-color: #ffffff; }
+  [data-theme="dark"] .list-group-item {
+    background-color: #242644;
+    border-color: #242644 !important;
+    color: #ffffff !important; }
+  [data-theme="dark"] .notification-area .list-group-item h6 {
+    color: #ffffff; }
+  [data-theme="dark"] .notification-area .list-group-item:hover h6,
+  [data-theme="dark"] .notification-area .list-group-item:focus h6 {
+    color: #ffaf00; }
+  [data-theme="dark"] .notification-area .list-group-item.readed {
+    background-color: #0C153B; }
+  [data-theme="dark"] .single-settings .button.r {
+    border-color: rgba(255, 255, 255, 0.15); }
+  [data-theme="dark"] .single-settings .data-content a:hover, [data-theme="dark"] .single-settings .data-content a:focus {
+    color: #ffaf00; }
+  [data-theme="dark"] .layout-options a {
+    background-color: #242644; }
+  [data-theme="dark"] .layout-options a:hover,
+  [data-theme="dark"] .layout-options a:focus,
+  [data-theme="dark"] .layout-options a.active {
+    background-color: #ea4c62; }
+  [data-theme="dark"] .post-content,
+  [data-theme="dark"] .selection-panel.bg-white,
+  [data-theme="dark"] .product-title-meta-data.bg-white,
+  [data-theme="dark"] .cart-form-wrapper.bg-white,
+  [data-theme="dark"] .p-specification.bg-white,
+  [data-theme="dark"] .rating-and-review-wrapper.bg-white,
+  [data-theme="dark"] .ratings-submit-form.bg-white {
+    background-color: #242644 !important; }
+  [data-theme="dark"] .p-wishlist-share a {
+    color: #ea4c62; }
+  [data-theme="dark"] .p-wishlist-share a:last-child {
+    color: #ffaf00; }
+  [data-theme="dark"] .single-user-review {
+    border-color: rgba(255, 255, 255, 0.2); }
+  [data-theme="dark"] .accordian-card .accordian-header button {
+    color: #ffaf00; }
+  [data-theme="dark"] .accordian-card .accordian-header button.collapsed > span {
+    color: #ffffff; }
+  [data-theme="dark"] .faq-search-form input {
+    border-color: transparent; }
+  [data-theme="dark"] .product-card .delete-btn,
+  [data-theme="dark"] .horizontal-product-card .product-thumbnail-side .delete-btn {
+    color: #020310; }
+  [data-theme="dark"] .product-title-meta-data::after {
+    background-image: url(img/core-img/curve2.png); }
+  [data-theme="dark"] .product-card .wishlist-btn {
+    color: #ea4c62; }
+  [data-theme="dark"] .catagory-card i {
+    color: #ffaf00; }
+  [data-theme="dark"] .blog-catagory-card a i {
+    color: #ffaf00; }
+  [data-theme="dark"] .blog-catagory-card a span {
+    color: #ffffff; }
+    [data-theme="dark"] .blog-catagory-card a span:hover, [data-theme="dark"] .blog-catagory-card a span:focus {
+      color: #ffaf00; }
+  [data-theme="dark"] .post-meta-data a span {
+    border-color: rgba(255, 255, 255, 0.7);
+    color: rgba(255, 255, 255, 0.7); }
+    [data-theme="dark"] .post-meta-data a span:hover, [data-theme="dark"] .post-meta-data a span:focus {
+      border-color: #ffaf00;
+      color: #ffaf00; }
+  [data-theme="dark"] .ratings-submit-form textarea.form-control {
+    border-color: rgba(255, 255, 255, 0.2);
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #ffffff !important; }
+  [data-theme="dark"] .blog-card .post-content .post-title {
+    color: #ffffff; }
+    [data-theme="dark"] .blog-card .post-content .post-title:hover, [data-theme="dark"] .blog-card .post-content .post-title:focus {
+      color: #ffaf00; }
+  [data-theme="dark"] .blog-card .post-content .post-meta a,
+  [data-theme="dark"] .blog-card .post-content .post-meta span {
+    color: rgba(255, 255, 255, 0.7); }
+    [data-theme="dark"] .blog-card .post-content .post-meta a:hover, [data-theme="dark"] .blog-card .post-content .post-meta a:focus,
+    [data-theme="dark"] .blog-card .post-content .post-meta span:hover,
+    [data-theme="dark"] .blog-card .post-content .post-meta span:focus {
+      color: #ffffff; }
+  [data-theme="dark"] .blog-card .post-content .bg-shapes .circle1,
+  [data-theme="dark"] .blog-card .post-content .bg-shapes .circle2,
+  [data-theme="dark"] .blog-card .post-content .bg-shapes .circle3,
+  [data-theme="dark"] .blog-card .post-content .bg-shapes .circle4 {
+    border-color: rgba(255, 255, 255, 0.1); }
+  [data-theme="dark"] .featured-product-card .product-description .product-title {
+    color: #ffffff; }
+    [data-theme="dark"] .featured-product-card .product-description .product-title:hover, [data-theme="dark"] .featured-product-card .product-description .product-title:focus {
+      color: #ffaf00; }
+  [data-theme="dark"] .cart-table .qty-text,
+  [data-theme="dark"] .form-control {
+    border-color: rgba(255, 255, 255, 0.2);
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #ffffff !important;
+    -webkit-box-shadow: none !important;
+            box-shadow: none !important; }
+    [data-theme="dark"] .cart-table .qty-text::-webkit-input-placeholder, [data-theme="dark"] .form-control::-webkit-input-placeholder {
+      color: #ffffff;
+      opacity: 1; }
+    [data-theme="dark"] .cart-table .qty-text::-moz-placeholder, [data-theme="dark"] .form-control::-moz-placeholder {
+      color: #ffffff;
+      opacity: 1; }
+    [data-theme="dark"] .cart-table .qty-text:-ms-input-placeholder, [data-theme="dark"] .form-control:-ms-input-placeholder {
+      color: #ffffff;
+      opacity: 1; }
+    [data-theme="dark"] .cart-table .qty-text::-ms-input-placeholder, [data-theme="dark"] .form-control::-ms-input-placeholder {
+      color: #ffffff;
+      opacity: 1; }
+    [data-theme="dark"] .cart-table .qty-text::placeholder,
+    [data-theme="dark"] .form-control::placeholder {
+      color: #ffffff;
+      opacity: 1; }
+    [data-theme="dark"] .cart-table .qty-text option,
+    [data-theme="dark"] .form-control option {
+      border-color: transparent !important;
+      background-color: #0C153B;
+      color: #ffffff !important; }
+  [data-theme="dark"] .register-form .form-control {
+    background-color: transparent !important; }
+    [data-theme="dark"] .register-form .form-control::-webkit-input-placeholder {
+      color: #ffffff;
+      opacity: 0.7; }
+    [data-theme="dark"] .register-form .form-control::-moz-placeholder {
+      color: #ffffff;
+      opacity: 0.7; }
+    [data-theme="dark"] .register-form .form-control:-ms-input-placeholder {
+      color: #ffffff;
+      opacity: 0.7; }
+    [data-theme="dark"] .register-form .form-control::-ms-input-placeholder {
+      color: #ffffff;
+      opacity: 0.7; }
+    [data-theme="dark"] .register-form .form-control::placeholder {
+      color: #ffffff;
+      opacity: 0.7; }
+  [data-theme="dark"] .agent-message-content .agent-message-text p {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #ffffff; }
+  [data-theme="dark"] .faq-search-form button {
+    color: #ffffff; }
+  [data-theme="dark"] .form-check-input {
+    background-color: #332858; }
+  [data-theme="dark"] .cart-form .quantity-button-handler {
+    border: transparent;
+    background-color: #332858;
+    color: #ffffff; }
+  [data-theme="dark"] .flash-sale-panel {
+    background-color: #242644 !important; }
+  [data-theme="dark"] .btn-warning {
+    color: #020310; }
+  [data-theme="dark"] .pwa-install-alert {
+    background-color: #242644 !important; }
+    [data-theme="dark"] .pwa-install-alert .btn-close {
+      -webkit-filter: invert(1) grayscale(100%) brightness(200%);
+              filter: invert(1) grayscale(100%) brightness(200%); }
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
